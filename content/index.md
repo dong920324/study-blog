@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+title: 歡迎來到我的學習部落格
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+這裡記錄我學雲端和 DevOps 的筆記，每學一段就寫一篇。
+
+- [[我的學習部落格會怎麼運作]]
+- [[SAA和ACE差在哪]]
